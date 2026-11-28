@@ -1,4 +1,4 @@
-// تنقّل بسيط بين الصفحات من القايمة الجانبية
+// تنقّل بسيط بين الصفحات من القايمة 
 const buttons=document.querySelectorAll(".menu button");
 const views=document.querySelectorAll(".view");
 function show(id){
