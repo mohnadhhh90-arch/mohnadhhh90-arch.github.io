@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مهند شعراوي | مطور برمجيات</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- شريط التنقل -->
+<nav class="navbar">
+  <div class="nav-inner">
+    <span class="logo">مهند شعراوي</span>
+    <div class="nav-links">
+      <a href="#home">الرئيسية</a>
+      <a href="#about">عني</a>
+      <a href="#skills">مهاراتي</a>
+      <a href="#works">أعمالي</a>
+      <a href="#contact">تواصل معي</a>
+    </div>
+  </div>
+</nav>
+
+<!-- الهيرو -->
+<header class="hero" id="home">
+  <h1>أهلاً، أنا <span class="accent">مهند شعراوي</span></h1>
+  <p class="tagline">مطور برمجيات ببني أنظمة سطح مكتب ومواقع ويب كاملة، من قاعدة البيانات لحد واجهة المستخدم.</p>
+  <div class="hero-btns">
+    <a class="btn btn-primary" href="#works">شوف أعمالي</a>
+    <a class="btn btn-outline" href="#contact">تواصل معي</a>
+  </div>
+</header>
+
+<!-- عني -->
+<section class="section" id="about">
+  <h2 class="section-title">عني</h2>
+  <div class="card about-card">
+    <!-- عدل السطرين دول -->
+    <p class="todo-highlight">✏️ اكتب هنا نبذة عنك: اسمك، جامعتك وكليتك وسنتك، وإيه اللي بتحب تشتغل فيه (سطرين أو تلاتة).</p>
+    <p>بحب أحول فكرة العميل لنظام شغال: شاشات واضحة، بيانات مترتبة، وتقارير تفيد صاحب الشغل فعلاً. شغال على مشاريع جامعية ومشاريع حرة، وكل مشروع عندي بيتبني بمعمارية واضحة وقاعدة بيانات مظبوطة.</p>
+  </div>
+</section>
+
+<!-- المهارات -->
+<section class="section section-alt" id="skills">
+  <h2 class="section-title">مهاراتي</h2>
+  <div class="skills-grid">
+    <div class="card skill-card"><h3>لغات البرمجة</h3><p>Java · SQL · PL/SQL · JavaScript</p></div>
+    <div class="card skill-card"><h3>قواعد البيانات</h3><p>Oracle · SQLite · تصميم الجداول والعلاقات والتقارير</p></div>
+    <div class="card skill-card"><h3>تطوير الويب</h3><p>HTML · CSS · JavaScript · نشر على Vercel وGitHub Pages</p></div>
+    <div class="card skill-card"><h3>أدوات</h3><p>NetBeans · Git وGitHub · تحليل المتطلبات وتصميم الشاشات</p></div>
+  </div>
+</section>
+
+<!-- الأعمال -->
+<section class="section" id="works">
+  <h2 class="section-title">أعمالي</h2>
+  <p class="section-sub">مشاريع اشتغلت عليها، لوحدي أو مع فريق.</p>
+
+  <div class="works-grid">
+
+    <!-- ====== كارت مشروع: نظام إدارة العقارات ====== -->
+    <article class="card work-card featured">
+      <div class="work-badge">مشروع تخرج · فريق</div>
+      <h3>نظام إدارة مكتب عقارات</h3>
+      <p>نظام سطح مكتب متكامل لإدارة مكتب عقاري: الوحدات والعقود والأقساط والصيانة والعملاء والمستخدمين والصلاحيات، مع داشبورد بحث وتنبيهات و٦ تقارير (الوحدات الخالية، العقود النشطة، المتأخرات، التحصيلات، العمولات، كشف حساب المالك).</p>
+      <ul class="work-points">
+        <li>٩ شاشات كاملة مع تسجيل دخول وصلاحيات مستخدمين</li>
+        <li>قاعدة بيانات Oracle بجداول مترابطة وقيود تحقق</li>
+        <li>تقارير مالية وإدارية قابلة للطباعة</li>
+      </ul>
+      <p class="tech">Java · Oracle SQL · PL/SQL</p>
+      <details class="team-details">
+        <summary>فريق التطوير (Team Tech Square)</summary>
+        <p><strong>قائد الفريق:</strong> مهند شعراوي</p>
+        <p>معاذ أحمد · معاذ وليد · محمد هيثم · مصطفى محمد · مصطفى رمضان · نور يوسف · مهند نصر · مروان نجدي · ياسين بسام</p>
+      </details>
+      <div class="work-links">
+        <!-- لما ترفع المشروع على GitHub حط اللينك هنا -->
+        <span class="btn btn-disabled todo-highlight">✏️ لينك الكود (هيتحط بعد رفع المشروع)</span>
+      </div>
+    </article>
+
+    <!-- ====== كارت مشروع: موقع (Vercel) ====== -->
+    <article class="card work-card">
+      <h3 class="todo-highlight">✏️ اسم المشروع (honda)</h3>
+      <p class="todo-highlight">✏️ اكتب وصف قصير للمشروع ده: بيعمل إيه وليه عملته.</p>
+      <p class="tech">JavaScript · HTML · CSS</p>
+      <div class="work-links">
+        <a class="btn btn-primary" href="https://honda-blond.vercel.app" target="_blank" rel="noopener">الموقع شغال</a>
+        <a class="btn btn-outline" href="https://github.com/mohnadhhh90-arch/honda" target="_blank" rel="noopener">الكود</a>
+      </div>
+    </article>
+
+    <!-- ====== كارت مشروع: موقع (Vercel) ====== -->
+    <article class="card work-card">
+      <h3 class="todo-highlight">✏️ اسم المشروع (host)</h3>
+      <p class="todo-highlight">✏️ اكتب وصف قصير للمشروع ده: بيعمل إيه وليه عملته.</p>
+      <p class="tech">JavaScript · HTML · CSS</p>
+      <div class="work-links">
+        <a class="btn btn-primary" href="https://host-omega-ten.vercel.app" target="_blank" rel="noopener">الموقع شغال</a>
+        <a class="btn btn-outline" href="https://github.com/mohnadhhh90-arch/host" target="_blank" rel="noopener">الكود</a>
+      </div>
+    </article>
+
+    <!--
+    ====== قالب كارت مشروع جديد ======
+    انسخ البلوك ده من هنا لحد نهاية الكومنت، وعدل العنوان والوصف والتقنيات واللينكات:
+
+    <article class="card work-card">
+      <h3>اسم المشروع</h3>
+      <p>وصف قصير: المشروع بيعمل إيه ومين بيستخدمه.</p>
+      <p class="tech">التقنيات المستخدمة</p>
+      <div class="work-links">
+        <a class="btn btn-primary" href="لينك الموقع لو موجود" target="_blank" rel="noopener">الموقع شغال</a>
+        <a class="btn btn-outline" href="لينك GitHub" target="_blank" rel="noopener">الكود</a>
+      </div>
+    </article>
+    -->
+
+  </div>
+</section>
+
+<!-- تواصل -->
+<section class="section section-alt" id="contact">
+  <h2 class="section-title">تواصل معي</h2>
+  <div class="card contact-card">
+    <p>عندك فكرة مشروع أو محتاج نظام لشغلك؟ ابعتلي.</p>
+    <div class="contact-btns">
+      <a class="btn btn-primary" href="https://github.com/mohnadhhh90-arch" target="_blank" rel="noopener">GitHub</a>
+      <!-- عدل اللينكات دي -->
+      <a class="btn btn-outline todo-highlight" href="mailto:your@email.com">✏️ الإيميل</a>
+      <a class="btn btn-outline todo-highlight" href="#">✏️ LinkedIn</a>
+      <a class="btn btn-outline todo-highlight" href="#">✏️ واتساب</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© مهند شعراوي — اتعمل بـ HTML وCSS</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
