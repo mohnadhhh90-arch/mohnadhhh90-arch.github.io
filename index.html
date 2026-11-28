@@ -4,125 +4,120 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>مهند شعراوي | Portfolio</title>
-<meta name="description" content="Portfolio لمهند شعراوي: مطور Java ومشروع نظام إدارة عقارات.">
+<meta name="description" content="Portfolio لمهند شعراوي: نظام إدارة عقارات بلغة Java وقاعدة بيانات Oracle.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="top">
-  <div class="wrap bar">
-    <a class="brand" href="#home">مهند شعراوي</a>
-    <nav>
-      <a href="#about">عني</a>
-      <a href="#skills">المهارات</a>
-      <a href="#project">المشروع</a>
-      <a href="#screens">الشاشات</a>
-      <a href="#video">الفيديو</a>
-      <a href="#contact">تواصل</a>
-    </nav>
-  </div>
-</header>
 
-<section id="home" class="hero">
-  <div class="wrap">
-    <p class="tag">Team Tech Square</p>
+<aside class="side">
+  <div class="me">
+    <div class="avatar">م</div>
     <h1>مهند شعراوي</h1>
-    <p class="sub">Java Developer | SQL &amp; PL/SQL | بيبني أنظمة سطح مكتب</p>
-    <div class="btns">
-      <a class="btn primary" href="#project">شوف المشروع</a>
-      <a class="btn" href="#contact">تواصل معايا</a>
+    <p>Java Developer</p>
+  </div>
+  <nav class="menu">
+    <button class="on" data-view="projects">المشاريع</button>
+    <button data-view="about">عني</button>
+    <button data-view="skills">المهارات</button>
+    <button data-view="contact">التواصل</button>
+  </nav>
+  <footer>© 2026 Team Tech Square</footer>
+</aside>
+
+<main class="main">
+
+  <!-- المشاريع -->
+  <section id="projects" class="view on">
+    <h2>المشاريع</h2>
+    <p class="lead">دوس على المشروع تشوف تفاصيله كاملة.</p>
+    <div class="plist">
+      <button class="pcard" id="openProject">
+        <span class="ptag">Desktop App</span>
+        <h3>نظام إدارة العقارات</h3>
+        <p>برنامج سطح مكتب بيدير شركة عقارات: وحدات، ملاك ومستأجرين، عقود، تحصيل، صيانة وتقارير.</p>
+        <span class="pmeta">Java · Oracle · 9 شاشات</span>
+        <span class="go">شوف المشروع ←</span>
+      </button>
     </div>
-  </div>
-</section>
+  </section>
 
-<section id="about" class="sec">
-  <div class="wrap">
-    <h2>عني</h2>
-    <p>أنا مهند شعراوي، مطور برمجيات من مصر. بشتغل بلغة Java على NetBeans، وبكتب SQL وPL/SQL على Oracle. قدت فريق بنى نظام إدارة عقارات كامل.
-    <br><span class="ph">✏️ [عدّل هنا: جملتين عن نفسك وجامعتك أو كليتك]</span></p>
-  </div>
-</section>
+  <!-- تفاصيل المشروع -->
+  <section id="project" class="view">
+    <button class="back" id="backProjects">→ رجوع للمشاريع</button>
+    <h2>نظام إدارة العقارات</h2>
+    <p class="lead">برنامج سطح مكتب بيدير شركة عقارات من الألف للياء: تسجيل الوحدات والملاك والمستأجرين، عقود الإيجار والبيع، تحصيل الدفعات، الصيانة، وتقارير جاهزة لصاحب الشركة.</p>
 
-<section id="skills" class="sec alt">
-  <div class="wrap">
-    <h2>المهارات</h2>
-    <div class="chips">
-      <span>Java</span><span>Swing</span><span>NetBeans</span><span>JDBC</span><span>Oracle</span><span>SQL</span><span>PL/SQL</span><span>SQLite</span><span>Git</span>
-    </div>
-  </div>
-</section>
-
-<section id="project" class="sec">
-  <div class="wrap">
-    <h2>المشروع: نظام إدارة العقارات</h2>
-    <p class="lead">برنامج سطح مكتب بيدير شركة عقارات: الوحدات، الملاك والمستأجرين، عقود الإيجار والبيع، التحصيل، الصيانة، والتقارير. تطوير فريق Team Tech Square، وأنا التيم ليدر.</p>
-    <div class="cards">
-      <div class="card"><h3>9 شاشات</h3><p>من تسجيل الدخول لحد الداشبورد والتقارير.</p></div>
-      <div class="card"><h3>8 جداول</h3><p>قاعدة بيانات Oracle بمفاتيح أساسية وأجنبية وقيود.</p></div>
-      <div class="card"><h3>صلاحيات</h3><p>كل مستخدم بيشوف الأزرار المسموحة لدوره بس.</p></div>
-      <div class="card"><h3>6 تقارير</h3><p>شاغرة، عقود سارية، إيجارات متأخرة، تحصيل، عمولات، كشف حساب مالك.</p></div>
-    </div>
-    <h3 class="mt">التقنيات</h3>
-    <ul class="list">
-      <li>الواجهة: Java Swing (NetBeans GUI Builder)</li>
-      <li>الاتصال بالداتابيز: JDBC و PreparedStatement</li>
-      <li>الداتابيز: Oracle (PK/FK، check constraints، trigger)</li>
-      <li>الجلسة والصلاحيات: Session class مع جدول roles</li>
-    </ul>
-    <p class="note">رابط الكود: <span class="ph">✏️ [حط رابط الريبو هنا]</span></p>
-  </div>
-</section>
-
-<section id="screens" class="sec alt">
-  <div class="wrap">
-    <h2>شاشات البرنامج</h2>
-    <p class="lead">دوس على اسم الشاشة تشوف شرحها.</p>
-    <div class="tabs" id="tabs"></div>
-    <div class="panel">
-      <div class="mock" aria-label="Mock-up">
-        <div class="mock-head" id="mockTitle"></div>
-        <div class="mock-body">
-          <div class="mock-side"><i></i><i></i><i></i><i></i><i></i></div>
-          <div class="mock-main">
-            <div class="mock-row"><b></b><b></b><b></b></div>
-            <div class="mock-table"><u></u><u></u><u></u><u></u><u></u></div>
-          </div>
-        </div>
-      </div>
-      <div class="info">
-        <h3 id="sName"></h3>
-        <p id="sDesc"></p>
-        <p class="meta" id="sTable"></p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="video" class="sec">
-  <div class="wrap">
-    <h2>فيديو شرح البرنامج</h2>
     <div class="video">
       <video controls preload="metadata" poster="assets/poster.png">
         <source src="assets/overview.mp4" type="video/mp4">
       </video>
-      <p class="note ph">✏️ حط الفيديو في assets باسم overview.mp4</p>
+      <p class="note ph">الفيديو بيشتغل لما ملف overview.mp4 يبقى جوه فولدر assets جنب الملفات</p>
     </div>
-  </div>
-</section>
 
-<section id="contact" class="sec alt">
-  <div class="wrap">
-    <h2>تواصل</h2>
+    <div class="stats">
+      <div class="stat"><b>9</b><span>شاشات</span></div>
+      <div class="stat"><b>8</b><span>جداول Oracle</span></div>
+      <div class="stat"><b>6</b><span>تقارير</span></div>
+      <div class="stat"><b>صلاحيات</b><span>كل مستخدم بيشوف أزرار دوره بس</span></div>
+    </div>
+
+    <h3>بيعمل إيه؟</h3>
+    <ul class="list">
+      <li>تسجيل دخول بمستخدمين وصلاحيات مختلفة.</li>
+      <li>تكويد المناطق والوحدات والملاك والمستأجرين.</li>
+      <li>عقود إيجار وبيع مربوطة بالوحدة والطرفين والتواريخ.</li>
+      <li>سندات تحصيل ودفعات ومبالغ مستحقة.</li>
+      <li>أعمال صيانة وتكلفتها والمسؤول عنها.</li>
+      <li>تقارير: وحدات شاغرة، عقود سارية، إيجارات متأخرة، تحصيل، عمولات، كشف حساب مالك.</li>
+    </ul>
+
+    <h3>اللغات والتقنيات المستخدمة</h3>
+    <div class="chips">
+      <span>Java</span><span>Java Swing</span><span>SQL</span><span>PL/SQL</span><span>Oracle Database</span><span>JDBC</span><span>NetBeans</span>
+    </div>
+
+    <h3>الفريق</h3>
+    <p class="lead">تم التطوير بواسطة فريق Team Tech Square.</p>
+    <div class="leader">التيم ليدر: مهند شعراوي</div>
+    <ul class="team">
+      <li>معاذ أحمد</li><li>معاذ وليد</li><li>محمد هيثم</li><li>مصطفى محمد</li><li>مصطفى رمضان</li>
+      <li>نور يوسف</li><li>مهند نصر</li><li>مروان نجدي</li><li>ياسين بسام</li>
+    </ul>
+
+  </section>
+
+  <!-- عني -->
+  <section id="about" class="view">
+    <h2>عني</h2>
+    <p class="about-p">أنا مهند شعراوي، مطور Java ومؤسس Team Tech Square. ببني أنظمة سطح مكتب باستخدام Java وOracle.</p>
+  </section>
+
+  <!-- المهارات -->
+  <section id="skills" class="view">
+    <h2>المهارات</h2>
+    <h3>لغات</h3>
+    <div class="chips"><span>Java</span><span>SQL</span><span>PL/SQL</span></div>
+    <h3>قواعد بيانات</h3>
+    <div class="chips"><span>Oracle</span><span>SQLite</span></div>
+    <h3>أدوات وتقنيات</h3>
+    <div class="chips"><span>Java Swing</span><span>NetBeans</span><span>JDBC</span><span>PreparedStatement</span></div>
+  </section>
+
+  <!-- التواصل -->
+  <section id="contact" class="view">
+    <h2>التواصل</h2>
+    <p class="lead">اختار أي طريقة تناسبك.</p>
     <div class="btns">
-      <a class="btn primary" href="mailto:YOUR_EMAIL@example.com">Email</a>
+      <a class="btn primary" href="https://wa.me/201156053850" target="_blank" rel="noopener">واتساب</a>
       <a class="btn" href="https://github.com/mohnadhhh90-arch" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="mailto:YOUR_EMAIL@example.com">Email</a>
       <a class="btn" href="https://www.linkedin.com/in/YOUR_PROFILE" target="_blank" rel="noopener">LinkedIn</a>
-      <a class="btn" href="https://wa.me/201156053850" target="_blank" rel="noopener">WhatsApp</a>
     </div>
-    <p class="note ph">✏️ بدّل YOUR_EMAIL و YOUR_PROFILE ببياناتك</p>
-  </div>
-</section>
+    <p class="note ph">بدّل YOUR_EMAIL و YOUR_PROFILE بحساباتك.</p>
+  </section>
 
-<footer><div class="wrap">© 2026 مهند شعراوي | Team Tech Square</div></footer>
+</main>
+
 <script src="script.js"></script>
 </body>
 </html>
